@@ -4,7 +4,7 @@ int main(void) {
     double a, b, result;
     char op;
 
-    printf("Enter an expression (for example: 10 + 5): ");
+    printf("Enter an expression : ");
     if (scanf("%lf %c %lf", &a, &op, &b) != 3) {
         printf("Invalid input.\n");
         return 1;
@@ -28,7 +28,7 @@ int main(void) {
             result = a / b;
             break;
         default:
-            printf("Invalid operator. Use +, -, *, or /.\n");
+            printf("Invalid operator...\n");
             return 1;
     }
 
